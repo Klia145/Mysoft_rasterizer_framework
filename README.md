@@ -180,20 +180,28 @@
 # 1. Clone the repository
 git clone [https://github.com/Klia145/YuuTinyRender.git](https://github.com/Klia145/YuuTinyRender.git)
 cd YuuTinyRender
+```
 
+```bash
 # 2. Build
 mkdir build && cd build
 cmake ..
 cmake --build . --config Release
-
-# 3. Run
-# Windows (PowerShell)
-.\bin\viewer.exe
-# Linux / macOS
-./bin/viewer
 ```
 
+```bash
+# 3. Run
+# Windows (PowerShell)
+.\bin\viewer.exe 
+# Linux / macOS
+./bin/viewer
 
+```
+
+```bash 
+#or
+./build_cmake.ps1       
+```
 ##  致谢与参考 (Acknowledgements)
 
 ###  学习资源 (Learning Resources)
