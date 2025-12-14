@@ -177,15 +177,20 @@
 ### 构建 (CMake)
 
 ```bash
+# 1. Clone the repository
+git clone [https://github.com/Klia145/YuuTinyRender.git](https://github.com/Klia145/YuuTinyRender.git)
+cd YuuTinyRender
 
-git clone [https://github.com/YourUsername/SoftwareRasterizer.git](https://github.com/YourUsername/SoftwareRasterizer.git)
-cd SoftwareRasterizer
-
+# 2. Build
 mkdir build && cd build
 cmake ..
 cmake --build . --config Release
 
-./SoftwareRasterizer
+# 3. Run
+# Windows (PowerShell)
+.\bin\viewer.exe
+# Linux / macOS
+./bin/viewer
 ```
 
 

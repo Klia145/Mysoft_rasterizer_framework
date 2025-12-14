@@ -66,3 +66,4 @@ Thumbs.db
 
 # [例外] 保留根目录的 SDL2.dll (为了让别人下载就能跑)
 !SDL2.dll
+!x86_64-w64-mingw32/bin/
