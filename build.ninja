@@ -56,8 +56,14 @@ build CMakeFiles/viewer.dir/main.cpp.obj: CXX_COMPILER__viewer_unscanned_Release
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
+
+build CMakeFiles/viewer.dir/src/Application.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/Application.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\Application.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
 
 build CMakeFiles/viewer.dir/src/DefaultShader.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/DefaultShader.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -66,8 +72,30 @@ build CMakeFiles/viewer.dir/src/DefaultShader.cpp.obj: CXX_COMPILER__viewer_unsc
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
+
+build CMakeFiles/viewer.dir/src/InputHandler.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/InputHandler.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\InputHandler.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
+
+build CMakeFiles/viewer.dir/src/Light.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/Light.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\Light.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
+
+build CMakeFiles/viewer.dir/src/RenderMode.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/RenderMode.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\RenderMode.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
 
 build CMakeFiles/viewer.dir/src/TextureSampler.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/TextureSampler.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -76,8 +104,22 @@ build CMakeFiles/viewer.dir/src/TextureSampler.cpp.obj: CXX_COMPILER__viewer_uns
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
+
+build CMakeFiles/viewer.dir/src/UI/UIManager.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/UI/UIManager.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\UI\UIManager.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src\UI
+
+build CMakeFiles/viewer.dir/src/UIManager.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/UIManager.cpp || cmake_object_order_depends_target_viewer
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\viewer.dir\src\UIManager.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++17 -Wall -O3 -ffast-math -fopenmp
+  INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
+  OBJECT_DIR = CMakeFiles\viewer.dir
+  OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
 
 build CMakeFiles/viewer.dir/src/antialiasing.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/antialiasing.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -86,8 +128,6 @@ build CMakeFiles/viewer.dir/src/antialiasing.cpp.obj: CXX_COMPILER__viewer_unsca
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/camera.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/camera.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -96,8 +136,6 @@ build CMakeFiles/viewer.dir/src/camera.cpp.obj: CXX_COMPILER__viewer_unscanned_R
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/colorTable.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/colorTable.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -106,8 +144,6 @@ build CMakeFiles/viewer.dir/src/colorTable.cpp.obj: CXX_COMPILER__viewer_unscann
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/geometry.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/geometry.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -116,8 +152,6 @@ build CMakeFiles/viewer.dir/src/geometry.cpp.obj: CXX_COMPILER__viewer_unscanned
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/manager/ModelManager.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/manager/ModelManager.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -126,8 +160,6 @@ build CMakeFiles/viewer.dir/src/manager/ModelManager.cpp.obj: CXX_COMPILER__view
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src\manager
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/mat4.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/mat4.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -136,8 +168,6 @@ build CMakeFiles/viewer.dir/src/mat4.cpp.obj: CXX_COMPILER__viewer_unscanned_Rel
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/material.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/material.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -146,8 +176,6 @@ build CMakeFiles/viewer.dir/src/material.cpp.obj: CXX_COMPILER__viewer_unscanned
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/model.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/model.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -156,8 +184,6 @@ build CMakeFiles/viewer.dir/src/model.cpp.obj: CXX_COMPILER__viewer_unscanned_Re
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/mtl_parser.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/mtl_parser.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -166,8 +192,6 @@ build CMakeFiles/viewer.dir/src/mtl_parser.cpp.obj: CXX_COMPILER__viewer_unscann
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/renderer.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/renderer.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -176,8 +200,6 @@ build CMakeFiles/viewer.dir/src/renderer.cpp.obj: CXX_COMPILER__viewer_unscanned
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/shader/BlinnPhongShader.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/shader/BlinnPhongShader.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -186,8 +208,6 @@ build CMakeFiles/viewer.dir/src/shader/BlinnPhongShader.cpp.obj: CXX_COMPILER__v
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src\shader
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/shader/WireframeShader.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/shader/WireframeShader.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -196,8 +216,6 @@ build CMakeFiles/viewer.dir/src/shader/WireframeShader.cpp.obj: CXX_COMPILER__vi
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src\shader
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/tgaimage.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/tgaimage.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -206,8 +224,6 @@ build CMakeFiles/viewer.dir/src/tgaimage.cpp.obj: CXX_COMPILER__viewer_unscanned
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/utils.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/utils.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -216,8 +232,6 @@ build CMakeFiles/viewer.dir/src/utils.cpp.obj: CXX_COMPILER__viewer_unscanned_Re
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/vec2.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/vec2.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -226,8 +240,6 @@ build CMakeFiles/viewer.dir/src/vec2.cpp.obj: CXX_COMPILER__viewer_unscanned_Rel
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/vec3.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/vec3.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -236,8 +248,6 @@ build CMakeFiles/viewer.dir/src/vec3.cpp.obj: CXX_COMPILER__viewer_unscanned_Rel
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/src/vec4.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/src/vec4.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -246,8 +256,6 @@ build CMakeFiles/viewer.dir/src/vec4.cpp.obj: CXX_COMPILER__viewer_unscanned_Rel
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\src
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/imgui.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/imgui.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -256,8 +264,6 @@ build CMakeFiles/viewer.dir/imgui/imgui.cpp.obj: CXX_COMPILER__viewer_unscanned_
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/imgui_demo.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -266,8 +272,6 @@ build CMakeFiles/viewer.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__viewer_unsca
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/imgui_draw.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/imgui_draw.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -276,8 +280,6 @@ build CMakeFiles/viewer.dir/imgui/imgui_draw.cpp.obj: CXX_COMPILER__viewer_unsca
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/imgui_tables.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/imgui_tables.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -286,8 +288,6 @@ build CMakeFiles/viewer.dir/imgui/imgui_tables.cpp.obj: CXX_COMPILER__viewer_uns
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/imgui_widgets.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -296,8 +296,6 @@ build CMakeFiles/viewer.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILER__viewer_un
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdl2.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/backends/imgui_impl_sdl2.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -306,8 +304,6 @@ build CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdl2.cpp.obj: CXX_COMPILER
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui\backends
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 build CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdlrenderer2.cpp.obj: CXX_COMPILER__viewer_unscanned_Release D$:/Program/Software_Rasterizer/imgui/backends/imgui_impl_sdlrenderer2.cpp || cmake_object_order_depends_target_viewer
   CONFIG = Release
@@ -316,8 +312,6 @@ build CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdlrenderer2.cpp.obj: CXX_
   INCLUDES = -ID:/Program/Software_Rasterizer/include -ID:/Program/Software_Rasterizer/imgui -ID:/Program/Software_Rasterizer/imgui/backends -ID:/Program/Software_Rasterizer/x86_64-w64-mingw32/include/SDL2
   OBJECT_DIR = CMakeFiles\viewer.dir
   OBJECT_FILE_DIR = CMakeFiles\viewer.dir\imgui\backends
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
-  TARGET_PDB = bin\viewer.pdb
 
 
 # =============================================================================
@@ -327,18 +321,17 @@ build CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdlrenderer2.cpp.obj: CXX_
 #############################################
 # Link the executable bin\viewer.exe
 
-build bin/viewer.exe: CXX_EXECUTABLE_LINKER__viewer_Release CMakeFiles/viewer.dir/main.cpp.obj CMakeFiles/viewer.dir/src/DefaultShader.cpp.obj CMakeFiles/viewer.dir/src/TextureSampler.cpp.obj CMakeFiles/viewer.dir/src/antialiasing.cpp.obj CMakeFiles/viewer.dir/src/camera.cpp.obj CMakeFiles/viewer.dir/src/colorTable.cpp.obj CMakeFiles/viewer.dir/src/geometry.cpp.obj CMakeFiles/viewer.dir/src/manager/ModelManager.cpp.obj CMakeFiles/viewer.dir/src/mat4.cpp.obj CMakeFiles/viewer.dir/src/material.cpp.obj CMakeFiles/viewer.dir/src/model.cpp.obj CMakeFiles/viewer.dir/src/mtl_parser.cpp.obj CMakeFiles/viewer.dir/src/renderer.cpp.obj CMakeFiles/viewer.dir/src/shader/BlinnPhongShader.cpp.obj CMakeFiles/viewer.dir/src/shader/WireframeShader.cpp.obj CMakeFiles/viewer.dir/src/tgaimage.cpp.obj CMakeFiles/viewer.dir/src/utils.cpp.obj CMakeFiles/viewer.dir/src/vec2.cpp.obj CMakeFiles/viewer.dir/src/vec3.cpp.obj CMakeFiles/viewer.dir/src/vec4.cpp.obj CMakeFiles/viewer.dir/imgui/imgui.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_demo.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_draw.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_tables.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_widgets.cpp.obj CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdl2.cpp.obj CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdlrenderer2.cpp.obj | C$:/msys64/ucrt64/lib/libgomp.dll.a C$:/msys64/ucrt64/lib/libmingwthrd.a
+build bin/viewer.exe: CXX_EXECUTABLE_LINKER__viewer_Release CMakeFiles/viewer.dir/main.cpp.obj CMakeFiles/viewer.dir/src/Application.cpp.obj CMakeFiles/viewer.dir/src/DefaultShader.cpp.obj CMakeFiles/viewer.dir/src/InputHandler.cpp.obj CMakeFiles/viewer.dir/src/Light.cpp.obj CMakeFiles/viewer.dir/src/RenderMode.cpp.obj CMakeFiles/viewer.dir/src/TextureSampler.cpp.obj CMakeFiles/viewer.dir/src/UI/UIManager.cpp.obj CMakeFiles/viewer.dir/src/UIManager.cpp.obj CMakeFiles/viewer.dir/src/antialiasing.cpp.obj CMakeFiles/viewer.dir/src/camera.cpp.obj CMakeFiles/viewer.dir/src/colorTable.cpp.obj CMakeFiles/viewer.dir/src/geometry.cpp.obj CMakeFiles/viewer.dir/src/manager/ModelManager.cpp.obj CMakeFiles/viewer.dir/src/mat4.cpp.obj CMakeFiles/viewer.dir/src/material.cpp.obj CMakeFiles/viewer.dir/src/model.cpp.obj CMakeFiles/viewer.dir/src/mtl_parser.cpp.obj CMakeFiles/viewer.dir/src/renderer.cpp.obj CMakeFiles/viewer.dir/src/shader/BlinnPhongShader.cpp.obj CMakeFiles/viewer.dir/src/shader/WireframeShader.cpp.obj CMakeFiles/viewer.dir/src/tgaimage.cpp.obj CMakeFiles/viewer.dir/src/utils.cpp.obj CMakeFiles/viewer.dir/src/vec2.cpp.obj CMakeFiles/viewer.dir/src/vec3.cpp.obj CMakeFiles/viewer.dir/src/vec4.cpp.obj CMakeFiles/viewer.dir/imgui/imgui.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_demo.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_draw.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_tables.cpp.obj CMakeFiles/viewer.dir/imgui/imgui_widgets.cpp.obj CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdl2.cpp.obj CMakeFiles/viewer.dir/imgui/backends/imgui_impl_sdlrenderer2.cpp.obj | C$:/msys64/ucrt64/lib/libgomp.dll.a C$:/msys64/ucrt64/lib/libmingwthrd.a
   CONFIG = Release
   FLAGS = -O3 -DNDEBUG
   LINK_LIBRARIES = -lmingw32  -lSDL2main  -lSDL2  C:/msys64/ucrt64/lib/libgomp.dll.a  C:/msys64/ucrt64/lib/libmingwthrd.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   LINK_PATH = -LD:/Program/Software_Rasterizer/x86_64-w64-mingw32/lib
   OBJECT_DIR = CMakeFiles\viewer.dir
-  POST_BUILD = cd .
+  POST_BUILD = C:\Windows\system32\cmd.exe /C "cd /D D:\Program\Software_Rasterizer && C:\msys64\ucrt64\bin\cmake.exe -E copy_if_different D:/Program/Software_Rasterizer/x86_64-w64-mingw32/bin/SDL2.dll D:/Program/Software_Rasterizer/bin"
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\viewer.dir\
   TARGET_FILE = bin\viewer.exe
   TARGET_IMPLIB = libviewer.dll.a
-  TARGET_PDB = bin\viewer.pdb
+  TARGET_PDB = viewer.exe.dbg
 
 
 #############################################
@@ -387,14 +380,14 @@ build all: phony bin/viewer.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja D$:/Program/Software_Rasterizer/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/ucrt64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/ucrt64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.1.1/CMakeCCompiler.cmake CMakeFiles/4.1.1/CMakeCXXCompiler.cmake CMakeFiles/4.1.1/CMakeRCCompiler.cmake CMakeFiles/4.1.1/CMakeSystem.cmake CMakeLists.txt
+build build.ninja D$:/Program/Software_Rasterizer/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/ucrt64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.1.1/CMakeCCompiler.cmake CMakeFiles/4.1.1/CMakeCXXCompiler.cmake CMakeFiles/4.1.1/CMakeRCCompiler.cmake CMakeFiles/4.1.1/CMakeSystem.cmake CMakeLists.txt
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/msys64/ucrt64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/ucrt64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineRCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCCompiler.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeTestRCCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Determine-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.1.1/CMakeCCompiler.cmake CMakeFiles/4.1.1/CMakeCXXCompiler.cmake CMakeFiles/4.1.1/CMakeRCCompiler.cmake CMakeFiles/4.1.1/CMakeSystem.cmake CMakeLists.txt: phony
+build C$:/msys64/ucrt64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenMP.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-C.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.1.1/CMakeCCompiler.cmake CMakeFiles/4.1.1/CMakeCXXCompiler.cmake CMakeFiles/4.1.1/CMakeRCCompiler.cmake CMakeFiles/4.1.1/CMakeSystem.cmake CMakeLists.txt: phony
 
 
 #############################################

@@ -1,29 +1,68 @@
-# Build directories
+# ==========================
+# 1. 编译构建产物 (Build)
+# ==========================
 build/
 build_cmake/
 cmake-build-*/
+out/
+bin/
 
-# Compiled Object files (但不忽略obj目录本身)
-*.obj
+# 防止手滑在根目录运行 cmake 产生的垃圾文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ==========================
+# 2. 编译中间文件 (Object Files)
+# ==========================
 *.o
 *.pdb
+*.idb
+*.ipdb
 
-# Executables
+# [注意] C++编译产生的 .obj 文件
+*.obj
+# [例外] 但保留 obj/ 文件夹下的 3D 模型文件 (.obj)
+!obj/**/*.obj
+!obj/*.obj
+
+# ==========================
+# 3. 可执行文件 (Executables)
+# ==========================
 *.exe
 output_exe/
 
-# IDE
+# ==========================
+# 4. 编辑器配置 (IDE)
+# ==========================
 .clangd/
 .vscode/
+.vs/
+*.user
 
-# OS
+# ==========================
+# 5. 系统文件 (OS)
+# ==========================
 .DS_Store
 Thumbs.db
 
-# Output images (但保留模型贴图)
-*.png
+# ==========================
+# 6. 资源与媒体 (Assets)
+# ==========================
+# 忽略一般产生的日志和图片
 *.log
+*.tga
+*.png
+
+# [例外] 必须保留文档截图
 !docs/screenshots/*.png
-# 允许obj目录下的贴图文件
+!docs/screenshots/*.gif
+
+# [例外] 必须保留模型纹理
 !obj/**/*.tga
 !obj/**/*.png
+!obj/**/*.jpg
+
+# [例外] 保留根目录的 SDL2.dll (为了让别人下载就能跑)
+!SDL2.dll
